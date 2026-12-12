@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "username": "bitchballout"
+  },
+  "description": "yoio - rule-based chatbot, no AI, personal/free/non-commercial, trying to be communicative to the whole world (https://yoio.is-a.software)",
+  "records": [
+    {
+      "type": "CNAME",
+      "name": "@",
+      "value": "yoio-2tq.pages.dev",
+      "proxied": false
+    }
+  ]
+}
