@@ -1,0 +1,7 @@
+{
+  "owner": { "username": "muhammadali30051990-sketch", "email": "babaev_ma_piramit@mail.ru" },
+  "description": "my vpn relay",
+  "records": [
+    { "type": "A", "name": "@", "value": "62.133.62.101", "proxied": true }
+  ]
+}
